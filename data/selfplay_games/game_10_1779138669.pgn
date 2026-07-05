@@ -1,0 +1,10 @@
+[Event "ChessWala Self-Play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "AlphaZero Net"]
+[Black "AlphaZero Net"]
+[Result "1/2-1/2"]
+
+1. e4 e5 2. d4 d6 3. c3 a6 4. g3 c6 5. b3 Nf6 6. f3 g6 7. Kf2 Nxe4+ 8. fxe4 Bg7 9. Nf3 exd4 10. cxd4 h5 11. Bg5 Qb6 12. Be3 Nd7 13. d5 Qd8 14. Bd4 Ne5 15. dxc6 bxc6 16. Bxe5 Bxe5 17. Nxe5 Qb6+ 18. Kg2 dxe5 19. Qd6 Be6 20. Bc4 Rd8 21. Qxe5 O-O 22. Bxe6 fxe6 23. Rf1 Rxf1 24. Kxf1 Rf8+ 25. Kg2 Rf2+ 26. Kh3 Qe3 27. Qxe6+ Kg7 28. Nd2 Qxd2 29. Rh1 Qe2 30. Qe7+ Kh6 31. Qe6 Qf3 32. Rg1 Re2 33. Qc8 Qf2 34. Qh8+ Kg5 35. Qe5+ Kh6 36. Qf4+ Qxf4 37. gxf4 Rxe4 38. Rf1 Re3+ 39. Kg2 Rc3 40. Rf3 Rc2+ 41. Rf2 Rc3 42. f5 gxf5 43. Rxf5 Rc2+ 44. Kg3 Rxa2 45. Rc5 Rb2 46. Rxc6+ Kg5 47. Rxa6 Rxb3+ 48. Kg2 h4 49. Ra5+ Kg4 50. Ra4+ Kg5 51. Ra5+ Kg4 52. Ra4+ Kg5 53. Ra5+ Kg4 54. Ra4+ Kg5 55. Rc4 h3+ 56. Kf2 Kf5 57. Ra4 Kg5 58. Rc4 Kf5 59. Ra4 Kg5 60. Re4 Kf5 61. Re3 Rb2+ 62. Kg3 Rg2+ 63. Kxh3 Rg8 64. Re7 Rh8+ 65. Kg3 Rg8+ 66. Kf3 Rh8 67. Kg3 Rg8+ 68. Kf3 Rh8 69. Kg3 Rg8+ 70. Kf3 Rh8 71. Kg3 Rg8+ 72. Kf3 Rh8 73. Re2 Rh3+ 74. Kg2 Rb3 75. Rf2+ Kg4 76. Re2 Rd3 77. Re4+ Kf5 78. Re2 Kg4 79. Rf2 Rc3 80. Re2 Rb3 81. Rf2 Rc3 82. Re2 Rb3 83. Rf2 Rc3 84. Re2 Rb3 85. Rf2 Rc3 86. Re2 Rb3 87. Re4+ Kf5 88. Re2 Kg4 1/2-1/2
+

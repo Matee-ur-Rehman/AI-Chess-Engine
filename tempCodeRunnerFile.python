@@ -1,0 +1,29 @@
+from Crypto.PublicKey import ECC
+from Crypto.Signature import DSS
+from Crypto.Hash import SHA256
+
+# Key Generation
+key = ECC.generate(curve='P-256')
+public_key = key.public_key()
+
+# Signing
+def sign_message(message, key):
+    h = SHA256.new(message.encode())
+    signer = DSS.new(key, 'fips-186-3')
+    signature = signer.sign(h)
+    return signature
+
+# Verification
+def verify_signature(message, signature, public_key):
+    h = SHA256.new(message.encode())
+    verifier = DSS.new(public_key, 'fips-186-3')
+    try:
+        verifier.verify(h, signature)
+        return True
+    except ValueError:
+        return False
+
+# Test case
+msg = "ECDSA works!"
+sig = sign_message(msg, key)
+print("Signature valid:", verify_signature(msg, sig, public_key))

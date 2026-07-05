@@ -1,0 +1,29 @@
+# ChessWala Dependencies
+# Budget AlphaZero Chess Engine
+# ================================
+
+# Core ML
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Chess
+python-chess>=1.10.0
+
+# Data Processing
+numpy>=1.26.0
+tqdm>=4.66.0
+
+# GUI
+PyQt6>=6.6.0
+customtkinter>=5.2.0
+
+# PGN Parsing (fast)
+zstandard>=0.22.0
+
+# Logging & Visualization
+tensorboard>=2.15.0
+matplotlib>=3.8.0
+
+# Utilities
+requests>=2.31.0
+Pillow>=10.2.0

@@ -1,0 +1,7 @@
+venu/
+checkpoints/
+logs/
+_pycache_/
+*.pyc
+*.exe
+tempCodeRunnerFile

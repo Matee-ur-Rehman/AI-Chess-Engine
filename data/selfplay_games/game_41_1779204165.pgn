@@ -1,0 +1,10 @@
+[Event "ChessWala Self-Play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "AlphaZero Net"]
+[Black "AlphaZero Net"]
+[Result "1-0"]
+
+1. Nf3 d5 2. d4 Nf6 3. c4 c6 4. g3 dxc4 5. Bg2 Bh3 6. Bxh3 e5 7. Nxe5 Bb4+ 8. Kf1 Bc5 9. Be3 b6 10. Nxc4 h6 11. Kg2 Qd5+ 12. f3 Bd6 13. Nxd6+ Qxd6 14. Bf4 Qe7 15. Nc3 Qe3 16. Bxe3 O-O 17. Bf2 Nbd7 18. Bxd7 Nxd7 19. e4 Rad8 20. Re1 c5 21. d5 Ne5 22. f4 Nd7 23. e5 Nb8 24. d6 Nd7 25. Nd5 Nxe5 26. fxe5 Rfe8 27. Ne7+ Kf8 28. Qf3 Rxe7 29. dxe7+ Kxe7 30. Rad1 Re8 31. Qb7+ Kf8 32. Rd7 Kg8 33. Rxf7 Rf8 34. Rxf8+ Kxf8 35. e6 Kg8 36. Qf7+ Kh7 37. e7 h5 38. e8=Q Kh6 39. Qg6# 1-0
+
